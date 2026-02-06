@@ -1,0 +1,12 @@
+fastapi==0.109.0
+starlette==0.35.1
+uvicorn==0.27.0
+pydantic==2.12.5
+python-dotenv==1.2.1
+httpx==0.28.1
+autogen-agentchat==0.7.5
+autogen-core==0.7.5
+autogen-ext==0.7.5
+pillow==12.0.0
+loguru==0.7.3
+requests==2.32.5
